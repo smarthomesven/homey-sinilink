@@ -1,0 +1,9 @@
+{
+    "pair": {
+        "failed": "Invalid credentials",
+        "noemail": "Enter an email address",
+        "nopass": "Enter a password",
+        "save": "Save",
+        "saving": "Saving"
+    }
+}

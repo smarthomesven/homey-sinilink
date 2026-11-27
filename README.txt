@@ -1,0 +1,1 @@
+This app connects your Sinilink devices to Homey. The WFUSB dongle allows you to switch its USB output on and off, perfect for controlling a wall-mounted tablet's charger or for switching cheap USB powered gadgets like fans, lights and more.

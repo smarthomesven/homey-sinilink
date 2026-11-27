@@ -1,0 +1,36 @@
+{
+  "id": "com.sinilink",
+  "version": "1.0.0",
+  "compatibility": ">=12.4.0",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Sinilink"
+  },
+  "description": {
+    "en": "Smart relays for every system"
+  },
+  "category": [
+    "appliances"
+  ],
+  "permissions": [
+    "homey:wireless:ble"
+  ],
+  "source": "https://github.com/smarthomesven/homey-sinilink",
+  "bugs": {
+    "url": "https://github.com/smarthomesven/homey-sinilink/issues"
+  },
+  "brandColor": "#F69F00",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Sven Serlier",
+    "email": "sven@dypodex.com"
+  }
+}
